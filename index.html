@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f7f4ed">
+<title>時空交會與對話</title>
+<meta name="description" content="打破線性美術史的框架，讓十七世紀的古典光影、日本膠彩的平面與層次，以及當代圖畫的自由視角在同一個空間產生「跨時空對話」">
+<style>
+:root{--paper:#f7f4ed;--surface:#fffdf7;--ink:#282622;--muted:#645d53;--accent:#793c31;--line:#d2c8b9;--dark:#282924;--cream:#fffdf6;--sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;--serif:"Noto Serif TC","Songti TC","PMingLiU",Georgia,serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.85 var(--sans)}
+a{color:inherit;text-underline-offset:4px}
+a:focus-visible{outline:3px solid #ac775b;outline-offset:4px}
+.wrap{width:min(1100px,calc(100% - 64px));margin-inline:auto}
+header{border-bottom:1px solid var(--line)}
+.top{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:72px}
+.brand{font-family:var(--serif);font-weight:700;font-size:1.05rem;text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:clamp(12px,3vw,28px);font-size:.83rem;color:var(--muted)}
+nav a{text-decoration:none}nav a:hover{color:var(--accent)}
+.hero{padding:clamp(48px,8vw,105px) 0 42px;border-bottom:1px solid var(--line)}
+.hero h1{margin:0 0 24px;font-family:var(--serif);font-weight:800;font-size:clamp(2.5rem,8.8vw,7.5rem);letter-spacing:.015em;line-height:1.13;color:var(--accent);text-wrap:balance}
+.hero p{max-width:760px;margin:0 0 30px;font-size:clamp(1rem,2vw,1.3rem);color:var(--muted);line-height:1.95}
+.button{display:inline-flex;min-height:52px;align-items:center;justify-content:center;gap:24px;border-radius:3px;background:var(--accent);color:white;text-decoration:none;padding:13px 26px;font-weight:700;font-size:1rem}.button:hover{background:#562c24}
+.meta{display:grid;grid-template-columns:1.5fr 1fr 1fr;margin:32px 0 0;border-top:1px solid var(--line);padding:24px 0 0;gap:14px 24px}
+.meta dt{font-size:.75rem;color:var(--muted);letter-spacing:.12em}.meta dd{margin:4px 0 0;font-weight:650}
+.section{padding-block:clamp(42px,6vw,75px);border-bottom:1px solid var(--line);scroll-margin-top:18px}
+h2{font:700 clamp(1.7rem,3.8vw,2.65rem)/1.35 var(--serif);margin:0 0 28px;letter-spacing:.02em}
+h3{font-size:1.03rem;color:var(--accent);margin:0 0 16px}
+.intro-grid{display:grid;grid-template-columns:minmax(0,.65fr) minmax(0,1.35fr);gap:48px;align-items:start}
+.intro-text p{margin:0 0 22px}.intro-text p:first-child{font-family:var(--serif);font-weight:700;font-size:1.2rem;line-height:1.75}
+.works{list-style:none;padding:0;margin:0;border-top:1px solid var(--line)}
+.works li{display:grid;grid-template-columns:100px 1fr;align-items:center;gap:20px;border-bottom:1px solid var(--line);padding:20px 0}
+.art-id{font-family:Georgia,serif;color:var(--accent);font-size:.95rem;letter-spacing:.05em}
+.art-title{font-family:var(--serif);font-size:clamp(1rem,2vw,1.4rem);font-weight:700}
+.section-more{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.51fr);gap:clamp(24px,5vw,60px)}
+.steps{list-style:none;counter-reset:steps;padding:0;margin:0}
+.steps li{counter-increment:steps;display:grid;grid-template-columns:42px minmax(0,1fr);gap:14px;align-items:start;padding-block:13px;border-bottom:1px solid var(--line)}
+.steps li::before{content:counter(steps,decimal-leading-zero);font-family:Georgia,serif;font-weight:700;color:var(--accent);font-size:1.2rem}
+.device{background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--accent);padding:24px;align-self:start}.device p{margin:0}
+.experience{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:38px;align-items:center;background:var(--dark);color:var(--cream);border-radius:5px;padding:clamp(26px,5vw,52px);margin:48px 0}
+.experience h2{margin-bottom:18px}.experience .button{background:#f0e0ca;color:#382c25}.experience .button:hover{background:white}
+.url{display:block;overflow-wrap:anywhere;line-height:1.6;margin-top:16px;font-size:.86rem;color:#e8dccd}
+.qr{display:block;width:176px;max-width:100%;height:auto;border-radius:4px;background:white}
+footer{padding:0 0 40px;font-size:.82rem;line-height:1.8;color:var(--muted);overflow-wrap:anywhere}
+@media(max-width:720px){.wrap{width:calc(100% - 40px)}.top{padding:16px 0;align-items:flex-start;flex-direction:column;gap:9px}.hero{padding:42px 0 30px}.hero h1{font-size:clamp(2.25rem,9vw,4rem)}.meta{grid-template-columns:1fr 1fr}.meta>div:first-child{grid-column:1/-1}.intro-grid,.section-more,.experience{grid-template-columns:1fr;gap:24px}.works li{grid-template-columns:70px 1fr;gap:12px}.button{max-width:100%;width:100%}.qr{width:164px}.section{padding-block:36px}.intro-grid h2{margin-bottom:0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap top"><a class="brand" href="#home">時空交會與對話</a><nav aria-label="頁面導覽"><a href="#intro">藝廊介紹</a><a href="#works">精選畫作</a><a href="#steps">操作方式</a><a href="#experience">體驗連結</a></nav></div></header>
+<main class="wrap" id="home">
+<section class="hero"><h1>時空交會與對話</h1><p>打破線性美術史的框架，讓十七世紀的古典光影、日本膠彩的平面與層次，以及當代圖畫的自由視角在同一個空間產生「跨時空對話」</p><a class="button" href="https://jhen1111.github.io/1231/" target="_blank" rel="noopener noreferrer">開始體驗 <span aria-hidden="true">↗</span></a><dl class="meta" aria-label="基本資料"><div><dt>學系</dt><dd>當代視覺文化與實踐碩士</dd></div><div><dt>姓名</dt><dd>江奕箴</dd></div><div><dt>學號</dt><dd>11426508</dd></div></dl></section>
+<section id="intro" class="section intro-grid"><h2>任意門藝廊介紹</h2><div class="intro-text"><h3>內容說明</h3><p>當時間不再是一條直線，繪畫便成為跨越世紀的對話。</p><p>本展打破傳統美術史的編年框架，將十七世紀的古典畫作、日本膠彩與當代圖畫並置於同一空間。在這裡，十七世紀畫布上戲劇性的光影與歷史厚度，與日本膠彩中溫潤的礦物顆粒、靜謐的留白與箔彩相互映照；而當代圖畫則以自由奔放的視角與實驗性語彙，為古老的視覺記憶注入新的詮釋。</p><p>三種截然不同的時代、地域與媒材，在「折疊」的展場敘事中彼此滲透。我們邀請觀者放慢腳步，在古典的凝視、東方的幽微與當代的張力之間自由遊走，感受人類跨越四百年來，對光影、質感與情感的不變追尋。</p></div></section>
+<section id="works" class="section"><h2>精選畫作</h2><ul class="works"><li><span class="art-id">Art_01</span><span class="art-title">福拉哥納爾《鞦韆》</span></li><li><span class="art-id">Art_08</span><span class="art-title">拉斐爾《西斯汀聖母》</span></li><li><span class="art-id">Art_17</span><span class="art-title">委拉斯奎茲《宮女》</span></li><li><span class="art-id">Art_20</span><span class="art-title">林之助《少女》</span></li><li><span class="art-id">Art_31</span><span class="art-title">空山基《性感機器人》</span></li></ul></section>
+<section id="steps" class="section"><h2>操作方式</h2><div class="section-more"><ol class="steps"><li>用手機開啟體驗連結，允許使用相機。</li><li>手機對準有花紋的地面，慢慢左右掃 2～3 秒，再點地面放門。</li><li>從門口走進去，就站在藝廊裡。</li><li>點一幅畫，聽它的語音介紹；點另一幅，上一段會停。</li><li>走出門外語音會停；按「重新放置」可以換位置。</li></ol><aside class="device"><h3>建議裝置</h3><p>iPhone（Safari）或 Android（Chrome），開聲音，戴耳機更好。</p></aside></div></section>
+<section id="experience" class="experience"><div><h2>體驗連結</h2><a class="button" href="https://jhen1111.github.io/1231/" target="_blank" rel="noopener noreferrer">開啟 AR 藝廊 <span aria-hidden="true">↗</span></a><a class="url" href="https://jhen1111.github.io/1231/" target="_blank" rel="noopener noreferrer">https://jhen1111.github.io/1231/</a></div><img class="qr" src="data:image/png;base64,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" alt="掃描 QR Code 進入時空交會與對話 AR 藝廊" width="370" height="370"></section>
+<footer>展廳 3D 模型：Art Gallery by ALLrounder18（CGTrader），<a href="https://www.cgtrader.com/designers/allrounder18" target="_blank" rel="noopener noreferrer">https://www.cgtrader.com/designers/allrounder18</a></footer>
+</main>
+</body>
+</html>
